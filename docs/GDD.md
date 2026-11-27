@@ -1,6 +1,6 @@
 # Aqueles Caras Game: Documento de Design (GDD)
 
-> **Versão:** 1.0 · **Data:** 27/11/2026
+> **Versão:** 1.1 · **Data:** 27/11/2026
 > Este documento é a referência oficial do jogo. Qualquer mudança de regra deve ser feita aqui primeiro.
 
 ---
@@ -43,11 +43,12 @@ Jogo de **storytelling e dedução social** por voz, no navegador.
 
 ### 3.1 Preparação
 1. O jogo **sorteia em segredo** o dono da verdade e revela só aos participantes.
-2. O **dono da verdade escolhe o tema**, com base na história real dele.
+2. O **dono da verdade escolhe o tema**, com base na história real dele, e o **digita num campo de texto**.
    - **O jogo nunca define o tema.**
-3. O tema é anunciado a todos.
+3. O tema é anunciado a todos e fica escrito na tela e nas fichas.
 4. Os mentirosos têm um tempo para **preparar a história falsa** sobre o tema.
    - Podem pedir **ajuda ao jogo**, que sugere histórias falsas prontas (ver seção 8).
+   - Os participantes podem **conversar entre si** num canal de voz privado para combinar estratégia. Os jurados não ouvem.
 
 ### 3.2 Histórias
 5. Cada participante vai até o **ponto de fala** (a fogueira) e conta sua história por voz, **uma única vez**.
@@ -85,6 +86,7 @@ Repetem-se até sobrarem **2 participantes**. Partindo de 5, são 3 rodadas de e
 
 | Momento | Quem pode falar |
 |---|---|
+| Preparação | Participantes entre si, em canal privado (jurados não ouvem) |
 | História | Apenas quem está contando |
 | Pergunta | Apenas o jurado que pergunta |
 | Resposta | Apenas o participante perguntado |
@@ -156,6 +158,7 @@ Futuro: predefinições como "Rápida" e "Padrão".
 - Os personagens são **apenas avatares visuais**, sem habilidades nem efeito nas regras.
 - **10 personagens base**, todos liberados desde o início.
 - **Sem repetição** na mesma partida.
+- **Jurados usam uma toga** na cor do time (azul-lua) por cima do personagem, para diferenciar visualmente dos participantes.
 - O jogador escolhe o personagem preferido no **hub**. Se ele já estiver em uso na sala, escolhe outro livre no lobby.
 
 | # | Nome | Visual |
@@ -350,9 +353,6 @@ Obrigatório antes de abrir salas públicas:
 
 | Item | Situação |
 |---|---|
-| Visual diferente para participantes e jurados (ex.: toga) | Em aberto |
-| Como o dono da verdade informa o tema (voz ou texto) | Em aberto |
-| Participantes podem conversar entre si durante a preparação? | Em aberto |
 | Inversão de papéis entre partidas | Não por enquanto |
 | Arenas adicionais | Futuro |
 | Música e efeitos sonoros | Futuro |
