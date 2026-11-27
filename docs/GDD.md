@@ -353,6 +353,12 @@ Obrigatório antes de abrir salas públicas:
 
 | Item | Situação |
 |---|---|
+| Tempo para o jurado fazer a pergunta | Provisório: 20 s (configurável) |
+| Tempo de votação | Provisório: 20 s (configurável); quem não votar se abstém |
+| Tempo do voto da melhor mentira | Provisório: 20 s (configurável) |
+| Tempo do tema acabou sem tema | Provisório: o jogo espera o dono da verdade digitar (nunca escolhe o tema) |
+| Quem fala na revelação e no fim da partida | Provisório: todos os humanos, conversa livre |
+| Onde o jurado faz a pergunta | Provisório: do próprio lugar, com destaque; só participantes vão à fogueira |
 | Inversão de papéis entre partidas | Não por enquanto |
 | Arenas adicionais | Futuro |
 | Música e efeitos sonoros | Futuro |

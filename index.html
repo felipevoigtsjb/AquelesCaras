@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Aqueles Caras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Nunito:wght@600;800&display=swap" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <div id="labels" aria-hidden="true"></div>
+
+    <div id="banner" class="ui" hidden></div>
+    <div id="qcard" class="ui" hidden></div>
+    <aside id="roster" class="ui panel" hidden aria-label="Jogadores"></aside>
+    <aside id="side" class="ui panel" hidden aria-label="Papel e ficha"></aside>
+    <div id="actions" class="ui panel" hidden></div>
+    <div id="toasts" class="ui" aria-live="polite"></div>
+
+    <div id="devbar" class="ui panel" aria-label="Controles de teste">
+      <label for="speedSel">Velocidade</label>
+      <select id="speedSel">
+        <option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option>
+      </select>
+      <button type="button" class="btn ghost small" id="skipBtn" title="Encerra a fase atual">Pular fase</button>
+      <button type="button" class="btn ghost small" id="specBtn" aria-pressed="false" title="Tecla V">Espectador</button>
+      <label class="check"><input type="checkbox" id="autoChk" /> Piloto automático</label>
+    </div>
+    <div id="keys" class="ui">
+      <kbd>WASD</kbd> andar (momentos livres) · arraste para girar a câmera · <kbd>1</kbd>–<kbd>0</kbd> trocar jogador · <kbd>V</kbd> espectador
+    </div>
+
+    <div id="lobby" class="ui" hidden></div>
+    <div id="reveal" class="ui" hidden></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
