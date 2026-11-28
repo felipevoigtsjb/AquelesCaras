@@ -136,3 +136,10 @@ function frame(now: number): void {
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+
+// Acesso de depuração para testes automatizados (ex.: avançar a partida sem esperar o relógio).
+(window as unknown as { __aquelesCaras: unknown }).__aquelesCaras = {
+  get engine() {
+    return engine;
+  },
+};
